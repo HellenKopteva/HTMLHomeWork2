@@ -1,0 +1,57 @@
+body{
+    margin: 0px;
+    background-color: antiquewhite;
+    padding: 0px;
+}
+.main{
+    margin: 10px;
+    color: black;
+    height: 350px;
+    width: 300px;
+    background-color: rgb(245, 245, 245);
+    padding: 5px;
+}
+.name{
+    margin: 0px;
+    margin-left: 15px;
+    height: 30px;
+    width: 200px;
+    padding: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+    font-size: small;
+}   
+.main ul{
+    margin: 10px;
+    padding: 0px;
+    list-style-type: none;
+    font-size: smaller;
+    vertical-align: middle;
+}
+.main li{
+    height: 25px;
+    vertical-align: middle;
+    list-style-position: inside;
+    line-height: 25px;
+}
+.main li:nth-child(odd){
+    background-color: rgb(165, 204, 218);
+}
+.main li:nth-child(even){
+    background-color: rgb(173, 216, 230);
+}
+#checked{
+    background-color: rgb(226, 226, 226);
+}
+.main li span{
+    color: rgb(129, 10, 6);
+    font-size: 8px;
+    font-weight: bolder;
+    margin-left: 10px;
+}
+
+.icon{
+    height: 12px;
+    padding-left: 40px;
+    margin-right: 10px;
+}

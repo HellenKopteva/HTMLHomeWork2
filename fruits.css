@@ -1,0 +1,43 @@
+.body{
+    background-color: antiquewhite;
+    margin: 0px;
+}
+.main{
+    background-color: rgb(245, 150, 163);
+    width: 450px;
+    height: 200px;
+    padding: 10px;
+    margin: 0px;
+}
+.main ol{
+    width: 430px;
+    height: 180px;
+    /*background-color: rgb(200, 94, 99);*/
+    padding: 5px;
+    list-style-position: inside;
+    margin: 0px;
+    vertical-align: middle;
+}
+li{
+    background-color: rgb(200, 94, 99);
+    color: antiquewhite;
+    font-size: small;
+    vertical-align: middle;
+    list-style-position: inside;
+    margin: 6px;
+    height: 30px;
+    line-height: 30px;
+    padding-left: 10px;
+    padding-bottom: 0px;
+    padding-top: 0px;
+    
+}
+ 
+ li span{
+    padding: 7px;
+    height: 30px;
+    background-color: rgb(102, 17, 17);
+/*    margin-top: 5px;*/
+    vertical-align: middle;
+    margin-left: 3px;
+}

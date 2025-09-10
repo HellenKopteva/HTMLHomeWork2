@@ -1,0 +1,19 @@
+.main {
+    font-family: 'Weddings', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 10px;
+    background-color: rgb(241, 239, 235);
+    padding-left: 10px;
+    height: 500px;
+}
+.main dt{
+    height: 30px;
+}
+.main dd span{
+    color:rgb(89, 11, 177)
+}
+.space{
+    padding-left: 15px;
+}
+.greyText {
+    color: rgb(80, 80, 79);
+}
